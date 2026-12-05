@@ -1,42 +1,12 @@
 {
-  "last_updated": "2026-12-04T20:21:41Z",
+  "last_updated": "2026-12-05T02:52:43Z",
   "total_auctions": 100,
   "auctions": [
     {
       "auction_date": "",
-      "property_address": "8840 Thomas Lea Terrace, Montgomery Village, 20886",
-      "auction_time": "3:50 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Montgomery County, at the Court House Door, 50 Maryland Ave., Rockville, MD 20850",
-      "bid_deposit": "$5,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/155059",
-      "status": "active",
-      "county": "Montgomery County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 04, 2026",
-      "property_address": "10408 Nickelby Way, Damascus, 20872",
-      "auction_time": "3:54 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Montgomery County, at the Court House Door, 50 Maryland Ave., Rockville, MD 20850",
-      "bid_deposit": "$56,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/155459",
-      "status": "active",
-      "county": "Montgomery County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 04, 2026",
       "property_address": "705 Orchard Overlook, Unit #302, Odenton, 21113",
       "auction_time": "9:30 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Montgomery County, at the Court House Door, 50 Maryland Ave., Rockville, MD 20850",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Anne Arundel County, at the Court House Door, 8 Church Circle, Annapolis, MD 21401",
       "bid_deposit": "$30,000",
       "opening_bid": "",
       "principal_balance": "",
@@ -51,7 +21,7 @@
       "auction_date": "December 08, 2026",
       "property_address": "224 Nathan Way, Millersville, 21108",
       "auction_time": "9:35 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Montgomery County, at the Court House Door, 50 Maryland Ave., Rockville, MD 20850",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Anne Arundel County, at the Court House Door, 8 Church Circle, Annapolis, MD 21401",
       "bid_deposit": "$18,000",
       "opening_bid": "",
       "principal_balance": "",
@@ -360,7 +330,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/93659",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": "$80,100"
+      "full_cash_value": ""
     },
     {
       "auction_date": "December 10, 2026",
@@ -390,7 +360,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94359",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": "$140,500"
+      "full_cash_value": ""
     },
     {
       "auction_date": "December 10, 2026",
@@ -973,7 +943,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/124559",
-      "status": "active",
+      "status": "cancelled",
       "county": "Calvert County",
       "full_cash_value": ""
     },
@@ -1335,7 +1305,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/92759",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": "$80,100"
+      "full_cash_value": ""
     },
     {
       "auction_date": "December 17, 2026",
@@ -1491,7 +1461,7 @@
       "auction_date": "December 17, 2026",
       "property_address": "6612 Dogwood Road, Gwynn Oak, 21207",
       "auction_time": "11:47 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore County, at the Court House Door, 401 Bosley Ave. (Main Entrance Facing Patriot Plaza), Towson, MD 21204",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
       "bid_deposit": "$5,000",
       "opening_bid": "",
       "principal_balance": "",
@@ -1499,6 +1469,36 @@
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/114759",
       "status": "active",
+      "county": "Baltimore County",
+      "full_cash_value": ""
+    },
+    {
+      "auction_date": "December 17, 2026",
+      "property_address": "38 River Oaks Circle, Pikesville, 21208",
+      "auction_time": "11:49 AM",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
+      "bid_deposit": "$37,000",
+      "opening_bid": "",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "(410) 828-4838",
+      "detail_url": "https://realestate.alexcooper.com/lots/114959",
+      "status": "active",
+      "county": "Baltimore County",
+      "full_cash_value": ""
+    },
+    {
+      "auction_date": "December 17, 2026",
+      "property_address": "15813 York Road, Sparks, 21152",
+      "auction_time": "11:51 AM",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore County, at the Court House Door, 401 Bosley Ave. (Main Entrance Facing Patriot Plaza), Towson, MD 21204",
+      "bid_deposit": "$35,000",
+      "opening_bid": "",
+      "principal_balance": "",
+      "substitute_trustee": "",
+      "trustee_phone": "(410) 828-4838",
+      "detail_url": "https://realestate.alexcooper.com/lots/115159",
+      "status": "cancelled",
       "county": "Baltimore County",
       "full_cash_value": ""
     }
