@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T02:52:43Z",
+  "last_updated": "2026-12-08T01:16:10Z",
   "total_auctions": 100,
   "auctions": [
     {
@@ -13,7 +13,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/93059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Anne Arundel County",
       "full_cash_value": ""
     },
@@ -330,7 +330,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/93659",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$80,100"
     },
     {
       "auction_date": "December 10, 2026",
@@ -360,7 +360,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94359",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$140,500"
     },
     {
       "auction_date": "December 10, 2026",
@@ -613,7 +613,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/133059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Harford County",
       "full_cash_value": ""
     },
@@ -1305,7 +1305,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/92759",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$80,100"
     },
     {
       "auction_date": "December 17, 2026",
