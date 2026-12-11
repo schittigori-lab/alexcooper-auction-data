@@ -1,357 +1,12 @@
 {
-  "last_updated": "2026-12-10T02:22:41Z",
-  "total_auctions": 99,
+  "last_updated": "2026-12-11T05:16:50Z",
+  "total_auctions": 76,
   "auctions": [
     {
       "auction_date": "",
-      "property_address": "7100 Harford Road, Parkville, 21234",
-      "auction_time": "9:30 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$15,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/93059",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "346 South Calhoun Street, Baltimore, 21223",
-      "auction_time": "9:32 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$17,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/93259",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "947 Bennett Place, Baltimore, 21223",
-      "auction_time": "9:34 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$21,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/93459",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "404 Cambria Street, Baltimore, 21225",
-      "auction_time": "9:36 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$10,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/93659",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "5900 Pimlico Road, Baltimore, 21209",
-      "auction_time": "9:38 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$30,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/93859",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "800 Kevin Road, Baltimore, 21229",
-      "auction_time": "9:43 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$5,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/94359",
-      "status": "cancelled",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "2812 Kennedy Avenue, Baltimore, 21218",
-      "auction_time": "9:45 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$18,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/94559",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "3700 6th Street, Baltimore, 21225",
-      "auction_time": "9:47 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$16,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/94759",
-      "status": "cancelled",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "6565 Saint Helena Avenue, Baltimore, 21222",
-      "auction_time": "9:49 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$9,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/94959",
-      "status": "cancelled",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "4508 Penhurst Avenue, Baltimore, 21215",
-      "auction_time": "9:51 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$23,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/95159",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "1723 Ashburton Street, Baltimore, 21216",
-      "auction_time": "9:53 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$15,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/95359",
-      "status": "cancelled",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "4417 Wentworth Road, Baltimore, 21207",
-      "auction_time": "9:58 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$30,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/95859",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "6200-6202 Reisterstown Road, Baltimore, 21215",
-      "auction_time": "10:00 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$28,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/100059",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "10 W. Biddle Street & 1629 St. Paul Street, Baltimore,",
-      "auction_time": "10:15 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$50,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/101559",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "6235 Gilston Park Road, Catonsville, 21228",
-      "auction_time": "12:00 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$20,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/120059",
-      "status": "cancelled",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "6809 Eastridge Road, Gwynn Oak, 21207",
-      "auction_time": "12:02 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$10,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/120259",
-      "status": "active",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "10513 Braddock Run, Baltimore, 21220",
-      "auction_time": "12:07 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$50,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/120759",
-      "status": "cancelled",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "16 Chandelle Road, Baltimore, 21220",
-      "auction_time": "12:12 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$12,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/121259",
-      "status": "cancelled",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "7379 Maury Road, Baltimore a/r/t/a Windsor Mill, 21244",
-      "auction_time": "12:14 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$21,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/121459",
-      "status": "active",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "511 1/2 Charing Cross Road, Baltimore, 21229",
-      "auction_time": "12:16 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$14,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/121659",
-      "status": "active",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "6603 Krone Drive, Gwynn Oak, 21207",
-      "auction_time": "12:20 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$10,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/122059",
-      "status": "cancelled",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "1633 Cape May Road, Baltimore, 21221",
-      "auction_time": "12:22 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore County, at the Court House Door, 401 Bosley Ave. (Main Entrance Facing Patriot Plaza), Towson, MD 21204",
-      "bid_deposit": "$24,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/122259",
-      "status": "active",
-      "county": "Baltimore County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
-      "property_address": "4 Pleasantwind Court, Aberdeen, 21001",
-      "auction_time": "1:30 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Harford County, at the Court House Door, 20 W. Courtland St., Bel Air, MD 21014",
-      "bid_deposit": "$10,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/133059",
-      "status": "cancelled",
-      "county": "Harford County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 10, 2026",
       "property_address": "14 Fannies Meadow Court, Westminster, 21158",
       "auction_time": "11:00 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Harford County, at the Court House Door, 20 W. Courtland St., Bel Air, MD 21014",
+      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Carroll County, at the Old Court House Door, East entrance (Willis Street), Westminster, MD 21157",
       "bid_deposit": "$56,000",
       "opening_bid": "",
       "principal_balance": "",
@@ -388,7 +43,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/123059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Frederick County",
       "full_cash_value": ""
     },
@@ -403,7 +58,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/93059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Howard County",
       "full_cash_value": ""
     },
@@ -523,7 +178,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/140659",
-      "status": "active",
+      "status": "cancelled",
       "county": "Montgomery County",
       "full_cash_value": ""
     },
@@ -868,7 +523,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/113059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Allegany County",
       "full_cash_value": ""
     },
@@ -990,7 +645,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/91559",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$65,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1020,7 +675,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/92559",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$50,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1035,7 +690,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/92759",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$80,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1050,7 +705,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/92959",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$29,000"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1065,7 +720,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/93159",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$80,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1080,7 +735,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/93359",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$50,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1095,7 +750,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/93559",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$120,500"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1110,7 +765,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94059",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$198,200"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1125,7 +780,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94259",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$220,000"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1140,7 +795,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94459",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$153,100"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1155,7 +810,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/94659",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$193,500"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1170,7 +825,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/95059",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$128,300"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1185,7 +840,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/95259",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$75,000"
     },
     {
       "auction_date": "December 17, 2026",
@@ -1213,7 +868,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/114959",
-      "status": "active",
+      "status": "cancelled",
       "county": "Baltimore County",
       "full_cash_value": ""
     },
@@ -1485,7 +1140,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/100059",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$60,000"
     }
   ]
 }
