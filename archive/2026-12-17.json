@@ -1,24 +1,9 @@
 {
-  "last_updated": "2026-12-17T17:37:42Z",
-  "total_auctions": 25,
+  "last_updated": "2026-12-17T21:46:52Z",
+  "total_auctions": 24,
   "auctions": [
     {
       "auction_date": "",
-      "property_address": "910 Joyce Court, Aberdeen, 21001",
-      "auction_time": "1:30 PM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Harford County, at the Court House Door, 20 W. Courtland St., Bel Air, MD 21014",
-      "bid_deposit": "$18,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/133059",
-      "status": "cancelled",
-      "county": "Harford County",
-      "full_cash_value": ""
-    },
-    {
-      "auction_date": "December 17, 2026",
       "property_address": "10651 Wolfsville Road, Myersville, 21773",
       "auction_time": "12:40 PM",
       "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Frederick County, at the Court House Door, 100 W. Patrick St., Frederick, MD 21701",
