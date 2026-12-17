@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:47:41Z",
+  "last_updated": "2026-12-17T01:43:49Z",
   "total_auctions": 43,
   "auctions": [
     {
@@ -493,7 +493,7 @@
       "substitute_trustee": "",
       "trustee_phone": "(410) 828-4838",
       "detail_url": "https://realestate.alexcooper.com/lots/141059",
-      "status": "active",
+      "status": "cancelled",
       "county": "Washington County",
       "full_cash_value": ""
     },
