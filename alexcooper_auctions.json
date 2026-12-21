@@ -1,24 +1,9 @@
 {
-  "last_updated": "2026-12-18T21:33:48Z",
-  "total_auctions": 10,
+  "last_updated": "2026-12-21T20:45:34Z",
+  "total_auctions": 9,
   "auctions": [
     {
       "auction_date": "",
-      "property_address": "1223 Hollins Street, Baltimore, 21223",
-      "auction_time": "10:00 AM",
-      "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Baltimore City, at the Clarence M. Mitchell Court House, 100 North Calvert Street, Court House Door, Calvert Street entrance, Baltimore, MD 21202",
-      "bid_deposit": "$15,000",
-      "opening_bid": "",
-      "principal_balance": "",
-      "substitute_trustee": "",
-      "trustee_phone": "(410) 828-4838",
-      "detail_url": "https://realestate.alexcooper.com/lots/100059",
-      "status": "active",
-      "county": "Baltimore City",
-      "full_cash_value": "$60,000"
-    },
-    {
-      "auction_date": "December 21, 2026",
       "property_address": "2357 Terrapin Xing, Jessup, 20794",
       "auction_time": "9:35 AM",
       "auction_location": "THE ABOVE SALE(S) TO BE HELD  at the Circuit Court for Anne Arundel County, at the Court House Door, 8 Church Circle, Annapolis, MD 21401",
