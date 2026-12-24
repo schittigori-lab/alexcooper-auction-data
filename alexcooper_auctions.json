@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T18:21:25Z",
+  "last_updated": "2026-12-24T23:25:24Z",
   "total_auctions": 100,
   "auctions": [
     {
@@ -1095,7 +1095,7 @@
       "detail_url": "https://realestate.alexcooper.com/lots/100259",
       "status": "active",
       "county": "Baltimore City",
-      "full_cash_value": ""
+      "full_cash_value": "$165,000"
     },
     {
       "auction_date": "January 07, 2027",
